@@ -4,6 +4,9 @@
   "version": "1.0.0",
   "description": "Running notebook of screenshots",
   "main": "src/index.js",
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "scripts": {
     "start": "electron-forge start",
     "package": "electron-forge package",
